@@ -1,4 +1,4 @@
-# 🗳️ Avalanche Voting Platform
+# 🗳️ ONline Voting Platform
 
 A decentralized, transparent, and secure blockchain voting platform built on Avalanche Fuji Testnet.
 
@@ -18,9 +18,9 @@ make sure to have wallet to explore in deatil
 - **📱 Responsive Design**: Beautiful, mobile-friendly interface
 - **⚡ Fast & Scalable**: Optimized for performance on Avalanche network
 
-## 🏗️ AVALANCHE TECH USED:
+## 🏗️ TECH STACK USED:
 
-Blockchain & Security
+### Blockchain & Security
 
 ✅ Smart Contracts on Avalanche C-Chain using Solidity via Remix AI.
 
@@ -30,17 +30,23 @@ Blockchain & Security
 
 ✅ Proof of Vote NFT: Users get a proof NFT for participation (no vote data exposed).
 
-Transparency / Audit
+---
+
+### Transparency / Audit
 
 ✅ Public audit page: Displays election smart contract address, transaction hashes, and block explorer links.
 
 ✅ Immutable results: All votes recorded on Avalanche, cannot be tampered.
 
-Scalability & Future Vision
+---
+
+### Scalability & Future Vision
 
 🔹 Cross-chain ready: Avalanche → Polygon → Ethereum (future expansion).
 
-Accessibility & UX
+---
+
+### Accessibility & UX
 
 🌐 Multi-language UI: English, Hindi, and more.
 
@@ -50,18 +56,18 @@ Accessibility & UX
 
 🔊 Text-to-speech support for accessibility.
 
-AI Insights
+---
 
-we have built AND TRAINED AN AI AGENT  to analyze voters data pls do check out ,                 
+### AI Insights
+
+We have built and trained an AI agent to analyze voters data. Please check out:  
 https://avalanche-analytics-agentic-ai.onrender.com/
 
 🤖 After election closes, AI generates insights like:
 
-Turnout trends (e.g., +30% vs last election)
-
-Most popular login method (WalletConnect, email, etc.)
-
-Bridges AI + Blockchain storytelling for hackathons
+- Turnout trends (e.g., +30% vs last election)
+- Most popular login method (WalletConnect, email, etc.)
+- Bridges AI + Blockchain storytelling for hackathons
 
 ### Frontend (React + TypeScript + Tailwind)
 - **Voter Interface**: Public voting page with candidate selection
@@ -85,8 +91,6 @@ Bridges AI + Blockchain storytelling for hackathons
 - Access to Avalanche Fuji Testnet
 - Node.js 18+ and npm
 - MetaMask or Core Wallet browser extension
-
-
 
 ## 📊 Analytics Features
 
@@ -126,8 +130,6 @@ npm run test:integration
 
 
    ```
-
-
 ## 🔧 Development
 ### Project Structure
 ```
@@ -176,7 +178,7 @@ This project demonstrates:
 
 ---
 
-**Built with ❤️ for the Avalanche ecosystem**
+**Built with ❤️ for the great future**
 
 ## 👥 Team
 
@@ -184,3 +186,6 @@ This project demonstrates:
 - [Raj](https://github.com/yatish2026)
 - [Shaz](https://github.com/khateebshaziya26)
 - [Dia](https://github.com/Dcodex26)
+- [mahesh](https://github.com/mahesh)
+- [karthik](https://github.com/karthik)
+
