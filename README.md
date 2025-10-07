@@ -5,6 +5,9 @@ A decentralized, transparent, and secure blockchain voting platform built on Ava
 ## project :http://vote-fuji-flow.netlify.app
 make sure to have wallet to explore in deatil
 
+App:<img width="515" height="466" alt="image" src="https://github.com/user-attachments/assets/345a2767-6cc6-488f-b4a5-e27542cb11a0" />
+
+
 
 ## 🌟 Features
 
