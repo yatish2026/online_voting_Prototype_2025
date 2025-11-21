@@ -189,6 +189,5 @@ This project demonstrates:
 - [Raj](https://github.com/yatish2026)
 - [Shaz](https://github.com/khateebshaziya26)
 - [Dia](https://github.com/Dcodex26)
-- [mahesh](https://github.com/mahesh)
-- [karthik](https://github.com/karthik)
+
 
